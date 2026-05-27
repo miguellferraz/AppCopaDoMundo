@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AppCoupeDuMonde</string>
+    <string name="title_games">MATCHS</string>
+    <string name="title_scores">RÉSULTATS</string>
+    <string name="title_tables">CLASSEMENTS</string>
+    <string name="title_stadiums">STADES</string>
+</resources>

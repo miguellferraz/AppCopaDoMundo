@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F6F8">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SELECIONE O IDIOMA"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#0C2340"
+        android:layout_marginBottom="24dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <RadioGroup
+            android:id="@+id/radioGroupLanguages"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton android:id="@+id/radioEn" android:layout_width="match_parent" android:layout_height="60dp" android:text="English" android:textSize="16sp"/>
+            <RadioButton android:id="@+id/radioPt" android:layout_width="match_parent" android:layout_height="60dp" android:text="Português" android:textSize="16sp"/>
+            <RadioButton android:id="@+id/radioEs" android:layout_width="match_parent" android:layout_height="60dp" android:text="Español" android:textSize="16sp"/>
+            <RadioButton android:id="@+id/radioDe" android:layout_width="match_parent" android:layout_height="60dp" android:text="Alemão" android:textSize="16sp"/>
+            <RadioButton android:id="@+id/radioFr" android:layout_width="match_parent" android:layout_height="60dp" android:text="Francês" android:textSize="16sp"/>
+            <RadioButton android:id="@+id/radioIt" android:layout_width="match_parent" android:layout_height="60dp" android:text="Italiano" android:textSize="16sp"/>
+            <RadioButton android:id="@+id/radioRu" android:layout_width="match_parent" android:layout_height="60dp" android:text="Russo" android:textSize="16sp"/>
+            <RadioButton android:id="@+id/radioJa" android:layout_width="match_parent" android:layout_height="60dp" android:text="Japonês" android:textSize="16sp"/>
+        </RadioGroup>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnContinue"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="CONTINUAR"
+        android:backgroundTint="#0C2340"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AppCoppaDelMondo</string>
+    <string name="title_games">PARTITE</string>
+    <string name="title_scores">RISULTATI</string>
+    <string name="title_tables">CLASSIFICHE</string>
+    <string name="title_stadiums">STADI</string>
+</resources>

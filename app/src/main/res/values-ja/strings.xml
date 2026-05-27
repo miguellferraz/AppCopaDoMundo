@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ワールドカップアプリ</string>
+    <string name="title_games">試合</string>
+    <string name="title_scores">試合結果</string>
+    <string name="title_tables">順位表</string>
+    <string name="title_stadiums">スタジアム</string>
+</resources>

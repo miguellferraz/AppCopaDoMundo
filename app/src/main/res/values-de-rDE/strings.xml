@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">WeltmeisterschaftApp</string>
+    <string name="title_games">SPIELE</string>
+    <string name="title_scores">ERGEBNISSE</string>
+    <string name="title_tables">TABELLEN</string>
+    <string name="title_stadiums">STADIEN</string>
+</resources>

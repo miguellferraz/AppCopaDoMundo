@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">WorldCupApp</string>
+    <string name="title_games">GAMES</string>
+    <string name="title_scores">SCORES</string>
+    <string name="title_tables">TABLES</string>
+    <string name="title_stadiums">STADIUMS</string>
+</resources>

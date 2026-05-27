@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ПриложениеЧМ</string>
+    <string name="title_games">МАТЧИ</string>
+    <string name="title_scores">РЕЗУЛЬТАТЫ</string>
+    <string name="title_tables">ТАБЛИЦЫ</string>
+    <string name="title_stadiums">СТАДИОНЫ</string>
+</resources>

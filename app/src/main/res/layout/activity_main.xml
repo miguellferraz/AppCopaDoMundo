@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F6F8">
+
+    <!-- Linha 1 do Grid -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <!-- Card Jogos -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@android:color/white"
+            android:layout_margin="8dp"
+            android:elevation="4dp">
+
+            <ImageView android:layout_width="60dp" android:layout_height="60dp" android:src="@drawable/ic_launcher_foreground" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_games" android:textStyle="bold" android:layout_marginTop="12dp"/>
+        </LinearLayout>
+
+        <!-- Card Placares -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@android:color/white"
+            android:layout_margin="8dp"
+            android:elevation="4dp">
+
+            <ImageView android:layout_width="60dp" android:layout_height="60dp" android:src="@drawable/ic_launcher_foreground" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_scores" android:textStyle="bold" android:layout_marginTop="12dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Linha 2 do Grid -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <!-- Card Tabelas -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@android:color/white"
+            android:layout_margin="8dp"
+            android:elevation="4dp">
+
+            <ImageView android:layout_width="60dp" android:layout_height="60dp" android:src="@drawable/ic_launcher_foreground" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_tables" android:textStyle="bold" android:layout_marginTop="12dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardStadiums"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@android:color/white"
+            android:layout_margin="8dp"
+            android:elevation="4dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView android:layout_width="60dp" android:layout_height="60dp" android:src="@drawable/ic_launcher_foreground" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_stadiums" android:textStyle="bold" android:layout_marginTop="12dp" android:textColor="#D4AF37"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

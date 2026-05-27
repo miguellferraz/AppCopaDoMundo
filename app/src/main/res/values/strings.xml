@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AppCopaDoMundo</string>
+    <string name="title_games">JOGOS</string>
+    <string name="title_scores">PLACARES</string>
+    <string name="title_tables">TABELAS</string>
+    <string name="title_stadiums">ESTÁDIOS</string>
+</resources>
