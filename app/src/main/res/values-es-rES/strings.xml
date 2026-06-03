@@ -1,0 +1,8 @@
+<resources>
+    <string name="titulo_principal">Copa del Mundo 2026</string>
+    <string name="app_name">AppCopaDelMundo</string>
+    <string name="title_games">PARTIDOS</string>
+    <string name="title_scores">RESULTADOS</string>
+    <string name="title_tables">TABLAS</string>
+    <string name="title_stadiums">ESTADIOS</string>
+</resources>

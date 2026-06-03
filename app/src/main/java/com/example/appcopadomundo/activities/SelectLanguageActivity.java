@@ -11,6 +11,7 @@ import androidx.appcompat.app.AppCompatDelegate;
 import androidx.core.os.LocaleListCompat;
 
 import com.example.appcopadomundo.R;
+import com.example.appcopadomundo.database.ConfiguracaoModel;
 
 public class SelectLanguageActivity extends AppCompatActivity {
 
@@ -21,6 +22,10 @@ public class SelectLanguageActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_select_language);
+
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().hide();
+        }
 
         radioGroupLanguages = findViewById(R.id.radioGroupLanguages);
         btnContinue = findViewById(R.id.btnContinue);
@@ -55,11 +60,12 @@ public class SelectLanguageActivity extends AppCompatActivity {
                 LocaleListCompat appLocale = LocaleListCompat.forLanguageTags(languageTag);
                 AppCompatDelegate.setApplicationLocales(appLocale);
 
-                SharedPreferences prefs = getSharedPreferences("AppConfig", MODE_PRIVATE);
-                SharedPreferences.Editor editor = prefs.edit();
-                editor.putBoolean("isLanguageSelected", true);
-                editor.apply();
+                // 7ª ITERAÇÃO: Utiliza o model ConfiguracaoModel para gravar na tabela
+                // O método salvarIdioma que criamos já verifica se deve fazer Insert ou Update!
+                ConfiguracaoModel model = new ConfiguracaoModel(SelectLanguageActivity.this);
+                model.salvarIdioma(languageTag);
 
+                // Navega para a próxima tela
                 Intent intent = new Intent(SelectLanguageActivity.this, MainActivity.class);
                 startActivity(intent);
                 finish();

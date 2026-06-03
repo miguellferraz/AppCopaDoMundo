@@ -20,6 +20,10 @@
         <activity android:name=".activities.SelectLanguageActivity" />
         <activity android:name=".activities.MainActivity" />
         <activity android:name=".activities.StadiumsActivity" />
+        <activity android:name=".activities.StadiumDetailActivity" />
+        <activity android:name=".activities.GamesActivity" />
+        <activity android:name=".activities.ScoresActivity" />
+        <activity android:name=".activities.TablesActivity" />
 
     </application>
 

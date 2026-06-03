@@ -1,9 +1,12 @@
 package com.example.appcopadomundo.models;
 
-public class Stadium {
-    private String name;
-    private String city;
-    private int imageResource; // Referência da imagem no drawable
+import java.io.Serializable;
+
+public class Stadium implements Serializable {
+
+    private final String name;
+    private final String city;
+    private final int imageResource;
 
     public Stadium(String name, String city, int imageResource) {
         this.name = name;

@@ -4,7 +4,9 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:gravity="center"
-    android:background="#0C2340"> <!-- Azul escuro da Copa -->
+    android:background="#0C2340"
+    android:fitsSystemWindows="true">
+
 
     <ImageView
         android:layout_width="150dp"

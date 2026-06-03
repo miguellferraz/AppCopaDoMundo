@@ -3,6 +3,8 @@
         <item name="colorPrimary">#0C2340</item>
         <item name="colorPrimaryDark">#0C2340</item>
         <item name="colorAccent">#FFD700</item>
+        <item name="android:statusBarColor">#0C2340</item>
+        <item name="android:windowTranslucentStatus">false</item>
     </style>
     <style name="Theme.AppCopaDoMundo" parent="Base.Theme.AppCopaDoMundo" />
 </resources>

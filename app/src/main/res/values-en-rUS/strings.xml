@@ -1,4 +1,5 @@
 <resources>
+    <string name="titulo_principal">World Cup 2026</string>
     <string name="app_name">WorldCupApp</string>
     <string name="title_games">GAMES</string>
     <string name="title_scores">SCORES</string>
